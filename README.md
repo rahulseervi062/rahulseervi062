@@ -87,7 +87,7 @@ One-line description of what it does and what you used to build it.
 ### `> recent_activity`
 
 <!--START_SECTION:activity-->
-- No recent public activity found.
+- 🔨 Pushed 0 commits to [rahulseervi062/huddle](https://github.com/rahulseervi062/huddle)
 <!--END_SECTION:activity-->
 
 <br/>
